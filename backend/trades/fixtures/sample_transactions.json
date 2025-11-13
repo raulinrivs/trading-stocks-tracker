@@ -1,0 +1,38 @@
+[
+  {
+    "model": "trades.transaction",
+    "pk": 1,
+    "fields": {
+      "symbol": "ABC",
+      "type": "BUY",
+      "quantity": "100",
+      "price": "10.00",
+      "trade_date": "2025-01-01T10:00:00Z",
+      "metadata": {}
+    }
+  },
+  {
+    "model": "trades.transaction",
+    "pk": 2,
+    "fields": {
+      "symbol": "ABC",
+      "type": "BUY",
+      "quantity": "50",
+      "price": "12.00",
+      "trade_date": "2025-02-01T10:00:00Z",
+      "metadata": {}
+    }
+  },
+  {
+    "model": "trades.transaction",
+    "pk": 3,
+    "fields": {
+      "symbol": "ABC",
+      "type": "SELL",
+      "quantity": "120",
+      "price": "15.00",
+      "trade_date": "2025-03-01T10:00:00Z",
+      "metadata": {}
+    }
+  }
+]
